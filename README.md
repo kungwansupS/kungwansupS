@@ -14,6 +14,7 @@ Backend and AI developer in Chiang Mai, Thailand. I make Thai documents usable i
 ## Open source
 
 - **[thainorm](https://github.com/kungwansupS/thainorm)** repairs Thai text broken by PDFs, old encodings and OCR. It has no dependencies. Its [holdout test](https://github.com/kungwansupS/thainorm/blob/main/docs/HOLDOUT.md) covers 55,259 cases, with no change to the 36,311 that must stay as they are.
+- **[thaichunk](https://github.com/kungwansupS/thaichunk)** splits Thai documents into chunks for RAG. On held-out text, 60–66% of its cuts land on a real sentence end, against 34–41% for LangChain's recursive splitter.
 - **[lanescore](https://github.com/kungwansupS/lanescore)** shows why a hybrid search pushes the right answer down when it adds scores of different scales, and what RRF or min-max fusion would do instead.
 - **[TracePolicyKit](https://github.com/kungwansupS/TracePolicyKit)** turns the recorded tool calls of an AI agent into a least-privilege policy, in YAML or Rego for OPA, and tests it against simulated attacks.
 
